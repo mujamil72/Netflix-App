@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Netflix Clone</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: black;
+      color: white;
+    }
+
+    .hero {
+      position: relative;
+      height: 100vh;
+      background: url('https://assets.nflxext.com/ffe/siteui/vlv3/2b6ab841-2519-4ee9-9df6-3a76ddbbeb3b/ae60c4e7-2f4b-43d5-b181-812e20b47cf4/IN-en-20230814-popsignuptwoweeks-perspective_alpha_website_large.jpg') no-repeat center center/cover;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background: rgba(0,0,0,0.6);
+    }
+
+    .header {
+      position: absolute;
+      top: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 40px;
+      z-index: 2;
+    }
+
+    .header img {
+      width: 120px;
+    }
+
+    .header button {
+      background: #e50914;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      z-index: 2;
+      max-width: 600px;
+      padding: 0 20px;
+    }
+
+    .content h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .content h2 {
+      font-size: 1.5rem;
+      margin-bottom: 30px;
+    }
+
+    .email-form {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .email-form input[type="email"] {
+      padding: 12px;
+      font-size: 16px;
+      width: 300px;
+      border: none;
+      border-radius: 4px;
+    }
+
+    .email-form button {
+      background: #e50914;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    @media (max-width: 600px) {
+      .content h1 {
+        font-size: 2rem;
+      }
+      .content h2 {
+        font-size: 1rem;
+      }
+      .email-form input {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <div class="overlay"></div>
+    <div class="header">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Logonetflix.png" alt="Netflix Logo" />
+      <button>Sign In</button>
+    </div>
+
+    <div class="content">
+      <h1>Unlimited movies, TV shows and more</h1>
+      <h2>Watch anywhere. Cancel anytime.</h2>
+      <p>Ready to watch? Enter your email to create or restart your membership.</p>
+      <form class="email-form">
+        <input type="email" placeholder="Email address" required />
+        <button type="submit">Get Started ></button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
